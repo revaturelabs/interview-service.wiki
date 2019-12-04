@@ -2,3 +2,8 @@ We used JUnit and Karma Jasmine for testing. The target percentage of testing co
 
 ### Java Middle-end
 In the final calculation, our middle-end code had 71% testing coverage. This is at the low end of acceptable testing coverage, though it is sufficient for it to be used by a client. The lack of testing coverage is due to H2 acting slightly differently from a normal database. H2's internal database sometimes throws exceptions for configurations that work on a normal database and vice versa. Despite this setback, we were able to create enough automated testing coverage to push to master. Additionally, we performed rigorous user testing on uncovered portions of code to ensure that these portions work.
+
+### Known Bugs
+* Inserting comments into an interview not working, due to getting comments interviews by ID.
+* Interview controller testing causes Lazy Initialization exceptions. This only happens in testing, and has no affect on other logic layers.
+* Pipeline does not provide code smells or code coverage.
