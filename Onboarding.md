@@ -17,12 +17,14 @@ Interview Service (Angular Side): <br>
 `password: admin`
 
 2. The navigation bar is at the top of the screen. The first element, Create, is used to create new entries on the database.
+* Skills <br>
+Creates a new Skill with a given title
 * Job <br>
 Creates a new Job Offering
 * Profile <br>
-Creates a new Interviewee profile with a Name, Last name and Skills.
+Creates a new Interviewee profile with a First name, Last name, Skills, and description.
 * Interview <br>
-Creates a new Interview date to be linked with an already existing profile.
+Creates a new Interview date to be linked with an already existing profile and job.
 
 3. The other options on the navigation bar are:
 * View Profiles <br>
