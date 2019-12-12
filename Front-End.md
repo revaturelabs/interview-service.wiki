@@ -1,1 +1,1 @@
-A quick description of the classes used for this tier.
+The Angular portion of the application is developed using the MVC architecture. The models are developed to emulate the models in the Back End for ease of marshalling using Angular's Observables. The view layer is the various functional components that we have developed in Angular, each with their own set of HTML, CSS, and Typescript. The controllers are handled using the service layer, which is where the HTTP request logic is located.
