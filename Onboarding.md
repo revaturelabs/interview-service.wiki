@@ -9,12 +9,6 @@ User Service: <br>
 Interview Service (Angular Side): <br>
 `https://github.com/revaturelabs/Interview-Tracker-Angular.git` <br>
 
-### Spring Enviroment Variables
-`JDBC_URL: jdbc:postgresql://postgresql-class.cks98gmxels6.us-west-1.rds.amazonaws.com:5432/interview_tracker_db`
-         `?currentSchema=user_service`
-<br>
-`JDBC_USERNAME: sep1909` <br>
-`JDBC_PASSWORD: interview123`
 
 ### Navigation
 
